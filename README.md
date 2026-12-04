@@ -4,9 +4,7 @@ Coursework for the Infineon XMC1400 Boot Kit, developed in DAVE IDE. The case st
 
 | Case study | Contents |
 | --- | --- |
-| 1 | HVAC blower command reception over CAN and LED output on the XMC1400. Project and report pending upload. |
+| [1](case-study-01/) | CAN blower command reception and LED output on the XMC1400. [Work journal](case-study-01/report/HVAC_BCM_Work_Journal_EN.docx) and [application source](case-study-01/project/). |
 | 2 | Not published. |
 | 3 | Not published. |
 | 4 | Not published. |
-
-Case Study 1 will contain the DAVE project and source code under `case-study-01/project/`, and the work journal under `case-study-01/report/`.
